@@ -1,0 +1,60 @@
+DOGSSOULS — La Marcha de los Caídos
+Proyecto para GDevelop 5 · Plataformas 2D estilo souls-like
+================================================================
+
+QUÉ ES ESTO
+-----------
+Dogssouls es un juego de plataformas 2D controlado por un perro, con
+dificultad inicial inspirada en Demon's Souls / Elden Ring en 2D:
+los enemigos golpean fuerte, cada moneda cuenta y caer al vacío duele.
+
+REQUISITOS
+----------
+- GDevelop 5 (versión reciente,5.6 o superior recomendada).
+  Descarga gratuita: https://gdevelop.io/
+
+CÓMO ABRIRLO
+------------
+1. Abre GDevelop 5.
+2. En la pantalla de inicio elige "Abrir un proyecto" (Open).
+3. Selecciona el archivo "game.json" de esta carpeta.
+4. Espera a que cargue el proyecto (aparecerá "Dogssouls" con7 escenas).
+
+CÓMO EJECUTARLO / PROBARLO
+--------------------------
+- Pulsa el botón de Vista previa (Preview, icono de play) o la tecla F4.
+- El juego arranca en el menú principal.
+
+CONTROLES
+---------
+Flechas izquierda/derecha o A / D .... moverse
+Espacio o W o Flecha arriba ........... saltar
+F .................................... atacar (arco de golpe)
+E .................................... abrir la tienda de potenciadores
+Teclas 1 a 5 ......................... comprar mejoras en la tienda
+Esc .................................. volver de la tienda a la etapa
+Enter ............................... menú / reintentar / victoria
+
+CONTENIDO DEL JUEGO
+-------------------
+- 3 etapas: La Cripta, El Foso y La Atalaya (cada vez más duras).
+- Barra de vida, monedas en el mapa y enemigos con patrulla.
+- Tienda de potenciadores (E): Vitalidad, Fuerza, Zancada, Salto y Poción.
+- Bonus al completar cada etapa: 50 monedas x etapa + curación total.
+- Al morir pierdes el 25% de las monedas, pero conservas las mejoras.
+- Estilo souls: frames de invencibilidad, retroceso al recibir daño,
+  precipicios mortales y pinchos.
+
+ESTRUCTURA DEL PROYECTO
+-----------------------
+game.json ............ proyecto de GDevelop 5 (escenas, objetos, eventos)
+assets/ .............. sprites, fondos y efectos de sonido (PNG y WAV)
+INSTRUCCIONES.txt .... este archivo
+
+NOTA
+----
+En el repositorio también encontrarás una demo HTML5 jugable (index.html +
+game.js) con la misma jugabilidad, por si quieres probarla en el navegador
+sin abrir GDevelop.
+
+¡Que tengas suerte en la marcha, perrito!
